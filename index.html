@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">`
+
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="font-family: sans-serif; text-align: center; padding-top: 50px;">
+    <h1>Welcome To MEC Website</h1>
+    <h1>
+
+        <p>Sem Mark Grading System</p>
+    </h1>
+    <h3>Enter Score (0-100)</h3>
+    <input type="number" id="score" placeholder="e.g. 85">
+    <button onclick="getGrade()">Check Grade</button>
+    <h2 id="result"></h2>
+
+
+    <script>
+        function getGrade() {
+            let score = document.getElementById("score").value;
+            let grade = "";
+
+            if (score === "") {
+                grade = "Please enter a number";
+            } else if (score >= 90) {
+                grade = "A";
+            } else if (score >= 80) {
+                grade = "B";
+            } else if (score >= 70) {
+                grade = "C";
+            } else if (score >= 60) {
+                grade = "D";
+            } else {
+                grade = "U";
+            }
+
+            document.getElementById("result").innerText = "Grade: " + grade;
+        }
+    </script>
+
+</body>
+
+</html>

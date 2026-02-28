@@ -1,0 +1,49 @@
+.forget{
+    font-size: 20px;
+    color: rgb(224, 33, 7);
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+.forget:hover{
+     color: #2769d3;
+     text-decoration:underline;
+     cursor:crosshair;
+     font-size: 50px;   
+}
+body{
+    background-color: rgb(17, 209, 135);
+    margin: 10% 10% 10% 10%;
+    background: url('./download\ \(1\).jpg');
+    background-size: contain ;
+   
+}
+button{
+    color: #07ec4c8a;
+    border: 4px solid rgb(27, 255, 168);
+    background-color:rgb(12, 12, 12);
+    border-radius: 0.5%;
+    font-size:larger;
+}
+.card{
+    border: 5px solid rgb(104, 100, 100);
+    width: 30%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+h1{
+    color: #d61212;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.control{
+    display: flex;
+    flex-direction: column;
+}
+.input{
+    height: 30px;
+    width: 70%;
+    border-radius: 10px;
+
+}

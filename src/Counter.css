@@ -1,0 +1,12 @@
+button{
+    height: 30px;
+    width:80px ;
+    color: rgb(25, 25, 34);
+    font-size: small;
+    font-style: italic;
+    background-color: rgb(61, 59);
+}
+body{
+    background: url('./60251.jpg');
+
+}
